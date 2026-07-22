@@ -1,0 +1,32 @@
+### GET /
+GET http://localhost:5000
+###
+POST http://localhost:5003/auth/register
+Content-Type: application/json
+
+{
+    "username":"Sam",
+    "password":"SamSam0505"
+}
+
+###
+POST http://localhost:5003/auth/login
+Content-Type: application/json
+
+{
+    "username":"Sam",
+    "password":"SamSam0505"
+}
+
+###fetch todos
+GET http://localhost:5003/todos
+Authorization:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzg0NzM3NzQ0LCJleHAiOjE3ODQ4MjQxNDR9.zb7ttfINKXVyFW4YPehhlpzWWOioLZEpNrTy29RMmBE
+
+
+###
+POST http://localhost:5003/
+Authorization:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzg0NzM4MDgxLCJleHAiOjE3ODQ4MjQ0ODF9.HdH5z3GSTZycXCLRbp3hwP19KD2VxpPaIefKVkE2uB0
+
+{
+    "task":"java"
+}
