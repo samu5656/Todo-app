@@ -14,19 +14,33 @@ POST http://localhost:5003/auth/login
 Content-Type: application/json
 
 {
-    "username":"Sam",
-    "password":"SamSam0505"
+    "username":"samuthrikashrees@gmail.com",
+    "password":"SamSam05"
 }
 
 ###fetch todos
 GET http://localhost:5003/todos
-Authorization:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzg0NzM3NzQ0LCJleHAiOjE3ODQ4MjQxNDR9.zb7ttfINKXVyFW4YPehhlpzWWOioLZEpNrTy29RMmBE
-
+Authorization:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiaWF0IjoxNzg0Nzc2Mzg0LCJleHAiOjE3ODQ4NjI3ODR9.V-4ovij77tFnE061S32Xm4kkeDW5SsIBNVCKEchzNdk
 
 ###
-POST http://localhost:5003/
-Authorization:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzg0NzM4MDgxLCJleHAiOjE3ODQ4MjQ0ODF9.HdH5z3GSTZycXCLRbp3hwP19KD2VxpPaIefKVkE2uB0
+POST http://localhost:5003/todos
+Authorization:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzg0ODA2NzA1LCJleHAiOjE3ODQ4OTMxMDV9.GfLR_9jY5ZXxYYY0c2xSynDtJFVRV6WMUBsNXdFc5hU
+Content-Type: application/json
 
 {
     "task":"java"
 }
+
+### Update
+PUT http://localhost:5003/todos/2?page=4
+Authorization:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzg0ODA2NzA1LCJleHAiOjE3ODQ4OTMxMDV9.GfLR_9jY5ZXxYYY0c2xSynDtJFVRV6WMUBsNXdFc5hU
+Content-Type: application/json
+
+{
+    "completed":1
+}
+
+### Delete
+DELETE http://localhost:5003/todos/2?page=4
+Authorization:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzg0ODA2NzA1LCJleHAiOjE3ODQ4OTMxMDV9.GfLR_9jY5ZXxYYY0c2xSynDtJFVRV6WMUBsNXdFc5hU
+
